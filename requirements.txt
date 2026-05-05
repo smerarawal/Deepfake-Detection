@@ -1,0 +1,45 @@
+# ============================================================
+# Deepfake Detection System — Dependencies
+# ============================================================
+
+# Core ML
+torch>=2.2.0
+torchvision>=0.17.0
+torchaudio>=2.2.0
+transformers>=4.38.0          # Wav2Vec2
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# ONNX
+onnx>=1.16.0
+onnxruntime-gpu>=1.17.0       # use onnxruntime (CPU-only) if no CUDA
+
+# Computer Vision
+opencv-python>=4.9.0
+mediapipe>=0.10.9             # lip landmark detection
+retinaface-pytorch>=0.0.8     # face detection (alternative to MTCNN)
+facenet-pytorch>=2.5.3        # MTCNN face detector
+
+# Audio
+soundfile>=0.12.1
+resampy>=0.4.3
+opuslib>=3.0.1                # Opus audio codec (for RTP capture)
+
+# Network capture
+pyshark>=0.6.0                # requires wireshark/tshark installed
+scapy>=2.5.0
+
+# Data
+Pillow>=10.2.0
+tqdm>=4.66.0
+
+# Quantization
+onnxruntime-extensions>=0.10.1
+
+# Optional: webcam audio demo
+sounddevice>=0.4.6
+
+# Dev / eval
+tensorboard>=2.16.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
